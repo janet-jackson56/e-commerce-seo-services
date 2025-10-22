@@ -1,1 +1,3 @@
 # E-commerce SEO Services
+
+Built a smart contract for SEO agencies managing e-commerce optimization campaigns. The system covers three main workflows: keyword research, ranking tracking, and technical audits. Keywords get stored with difficulty scores and search volumes, rankings are tracked historically with positions and URLs, and technical audits record SEO scores alongside issue counts. The track-ranking function validates that keywords exist before logging position data, maintaining data integrity across the workflow. Simple but covers the essential SEO agency needs for client transparency and performance documentation.
